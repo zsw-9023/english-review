@@ -25,9 +25,12 @@ export function renderHome(root) {
   const state = getState();
   const stats = computeStats(data);
   const days = daysUntil(state.examDate);
-  const listeningSets = data.listening?.sets || [];
+  const allListening = data.listening?.sets || [];
+  const listeningTracked = allListening.filter((s) => !s.ungraded && (s.questions || []).length > 0);
+  const listeningVideos = allListening.filter((s) => s.ungraded).length;
+  const listeningQa = allListening.filter((s) => !s.ungraded && !(s.questions || []).length).length;
   const readingSets = data.readingPractice?.sets || [];
-  const listeningDone = listeningSets.filter((s) => state.listening?.[s.id]).length;
+  const listeningDone = listeningTracked.filter((s) => state.listening?.[s.id]).length;
   const readingDone = readingSets.filter((s) => state.readingPractice?.[s.id]).length;
 
   let countdownHtml;
@@ -119,12 +122,12 @@ export function renderHome(root) {
           iconName: 'fileText', tone: 'ok', p: Math.round(stats.writing.done / (stats.writing.total || 1) * 100),
           num: `${stats.writing.done}/${stats.writing.total}`,
         })}
-        ${listeningSets.length
+        ${allListening.length
           ? moduleCard({
-              href: '#/practice/listening', name: '听力', desc: `${listeningSets.length} 组练习`,
+              href: '#/practice/listening', name: '听力', desc: `${listeningTracked.length} 组听力${listeningVideos ? ` · ${listeningVideos} 视频` : ''}${listeningQa ? ' · 简答' : ''}`,
               iconName: 'headphones', tone: 'ok',
-              p: Math.round(listeningDone / listeningSets.length * 100),
-              num: `${listeningDone}/${listeningSets.length}`,
+              p: Math.round(listeningDone / (listeningTracked.length || 1) * 100),
+              num: `${listeningDone}/${listeningTracked.length}`,
             })
           : moduleCard({
               href: '#/practice/listening', name: '听力', desc: 'U校园 Unit 1–4 视听说',

@@ -1,5 +1,5 @@
 /* Service worker: offline-first app shell with background refresh. */
-const VERSION = 'v1';
+const VERSION = 'v2';
 const CACHE = `orca-exam-${VERSION}`;
 const CORE = [
   './',
