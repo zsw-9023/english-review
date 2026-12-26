@@ -25,6 +25,10 @@ reading = load("reading_practice.json", None)
 if reading:
     course["readingPractice"] = reading
 
+writing_samples = load("writing_samples.json", None)
+if writing_samples:
+    course.setdefault("writing", {})["samples"] = writing_samples.get("samples", [])
+
 out = ROOT / "js" / "data.js"
 out.parent.mkdir(parents=True, exist_ok=True)
 out.write_text("window.COURSE_DATA = " + json.dumps(course, ensure_ascii=False, indent=2) + ";\n", encoding="utf-8")

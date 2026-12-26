@@ -1,5 +1,5 @@
-/* Service worker: offline-first app shell with background refresh. */
-const VERSION = 'v2';
+/* Service worker: app shell offline-first, with bounded network-first updates for text assets. */
+const VERSION = 'v4';
 const CACHE = `orca-exam-${VERSION}`;
 const CORE = [
   './',
@@ -36,10 +36,52 @@ self.addEventListener('install', (event) => {
 self.addEventListener('activate', (event) => {
   event.waitUntil(
     caches.keys()
-      .then((keys) => Promise.all(keys.filter((k) => k.startsWith('orca-exam-') && k !== CACHE).map((k) => caches.delete(k))))
+      .then((keys) => Promise.all(
+        keys.filter((k) => k.startsWith('orca-exam-') && k !== CACHE).map((k) => caches.delete(k))
+      ))
       .then(() => self.clients.claim())
   );
 });
+
+const TEXT_RE = /\.(?:html|js|css|json|webmanifest)$/i;
+
+function isCacheable(res) {
+  return res && res.status === 200 && res.type === 'basic';
+}
+
+// Try network first, but fall back to cached copy after `waitMs` so a flaky/blocked
+// connection never blocks the app; the network response still refreshes the cache in background.
+async function networkFirst(request, cacheKey, waitMs) {
+  const cache = await caches.open(CACHE);
+  const cached = await cache.match(cacheKey);
+  const network = fetch(new Request(request, { cache: 'no-cache' })).then((res) => {
+    if (isCacheable(res)) cache.put(cacheKey, res.clone());
+    return res;
+  });
+  if (!cached) return network;
+  return new Promise((resolve) => {
+    let settled = false;
+    const finish = (res) => {
+      if (settled) return;
+      settled = true;
+      clearTimeout(timer);
+      resolve(res);
+    };
+    const timer = setTimeout(() => finish(cached), waitMs);
+    network.then((res) => finish(res)).catch(() => finish(cached));
+  });
+}
+
+async function cacheFirst(request) {
+  const cached = await caches.match(request);
+  if (cached) return cached;
+  const res = await fetch(request);
+  if (isCacheable(res)) {
+    const cache = await caches.open(CACHE);
+    cache.put(request, res.clone());
+  }
+  return res;
+}
 
 self.addEventListener('fetch', (event) => {
   const req = event.request;
@@ -47,33 +89,15 @@ self.addEventListener('fetch', (event) => {
   const url = new URL(req.url);
   if (url.origin !== self.location.origin) return;
 
-  // Navigations: network first, fall back to cached shell (works fully offline).
   if (req.mode === 'navigate') {
-    event.respondWith(
-      fetch(req)
-        .then((res) => {
-          const copy = res.clone();
-          caches.open(CACHE).then((c) => c.put('./index.html', copy));
-          return res;
-        })
-        .catch(() => caches.match('./index.html').then((r) => r || caches.match('./')))
-    );
+    event.respondWith(networkFirst(req, './index.html', 2500).catch(() => caches.match('./index.html')));
     return;
   }
 
-  // Everything else: cache first, update in background when online.
-  event.respondWith(
-    caches.match(req).then((cached) => {
-      const network = fetch(req)
-        .then((res) => {
-          if (res && res.status === 200 && res.type === 'basic') {
-            const copy = res.clone();
-            caches.open(CACHE).then((c) => c.put(req, copy));
-          }
-          return res;
-        })
-        .catch(() => cached);
-      return cached || network;
-    })
-  );
+  if (TEXT_RE.test(url.pathname) || url.pathname.endsWith('/')) {
+    event.respondWith(networkFirst(req, req, 1800).catch(() => caches.match(req)));
+    return;
+  }
+
+  event.respondWith(cacheFirst(req).catch(() => caches.match(req)));
 });

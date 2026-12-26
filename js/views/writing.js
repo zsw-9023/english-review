@@ -28,6 +28,7 @@ const STRUCTURE = [
 export function renderWriting(root) {
   const data = window.COURSE_DATA;
   const themes = data.writing?.themes || [];
+  const samples = data.writing?.samples || [];
   const state = getState();
   const doneCount = themes.filter((t) => ((state.writing?.[t.id] || '').match(/[A-Za-z][A-Za-z'-]*/g) || []).length >= 60).length;
 
@@ -91,6 +92,43 @@ export function renderWriting(root) {
           </div>
         </article>`;
     }).join('')}
+
+    ${samples.length ? `
+      <div class="section-title">
+        <span>参考范文 · ${samples.length} 篇</span>
+        <span class="section-sub">限时写完后对照</span>
+      </div>
+      ${samples.map((sm) => {
+        const en = (sm.essay || []).join('\n\n');
+        const zh = (sm.essayZh || []).join('\n\n');
+        const wc = (en.match(/[A-Za-z][A-Za-z'-]*/g) || []).length;
+        return `
+          <details class="card fold">
+            <summary>${esc(sm.topic || sm.title)}</summary>
+            <div class="stack" style="margin-top:12px">
+              <div>
+                <div class="eyebrow">题目</div>
+                <div class="q-text" style="font-size:15.5px;margin-top:2px">${esc(sm.title)}</div>
+              </div>
+              ${sm.prompt ? `<div class="small muted" style="line-height:1.75;white-space:pre-wrap">${esc(sm.prompt)}</div>` : ''}
+              ${(sm.points || []).length ? `<div>
+                <div class="field-label">写作要点</div>
+                <ul style="margin:0;padding-left:18px;display:flex;flex-direction:column;gap:3px;font-size:13.5px;line-height:1.65">
+                  ${sm.points.map((p) => `<li>${esc(p)}</li>`).join('')}
+                </ul>
+              </div>` : ''}
+              <div>
+                <div class="field-label">范文 · ${wc} words</div>
+                <div class="prose-en" style="white-space:pre-wrap;line-height:1.8">${esc(en)}</div>
+              </div>
+              <details class="fold">
+                <summary>参考译文</summary>
+                <div class="small" style="margin-top:8px;line-height:1.8;white-space:pre-wrap">${esc(zh)}</div>
+              </details>
+            </div>
+          </details>`;
+      }).join('')}
+    ` : ''}
 
     <section class="card soft">
       <div class="section-title" style="margin-bottom:8px">考场提醒</div>

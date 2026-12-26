@@ -927,6 +927,54 @@ window.COURSE_DATA = {
       "先明确立场或中心论点，再按“观点—论据—例证—总结”组织段落。",
       "结合三篇课文主题词与表达，避免空泛套话。",
       "120 分钟闭卷，写作建议控制在 25–30 分钟，预留检查时间。"
+    ],
+    "samples": [
+      {
+        "id": "sample1",
+        "label": "第一篇  自动驾驶与道路安全",
+        "topic": "自动驾驶与道路安全",
+        "title": "Can Autonomous Driving Make Our Roads Safer?",
+        "prompt": "Directions: For this part, you are allowed 30 minutes to write an essay.\nFor this part, you are allowed 30 minutes to write an essay on the topic “Can autonomous driving make our roads safer?” You should write at least 150 words but no more than 200 words. Your essay should cover:",
+        "points": [
+          "the safety benefits that self-driving technology may bring;",
+          "the risks or concerns it may involve;",
+          "what should be done to ensure its safe use."
+        ],
+        "translationTitle": "自动驾驶能让我们的道路更安全吗？",
+        "essay": [
+          "Autonomous driving has the potential to improve road safety. Self-driving systems never become tired, distracted, or drunk, and they can react to sudden dangers faster than humans. They also follow traffic rules consistently and may reduce human errors, which cause many accidents.",
+          "However, this technology still involves serious risks. Sensors may fail in bad weather or fail to recognize unusual objects. Software errors, cyberattacks, and unclear responsibility after accidents are also major concerns. In addition, drivers may become too confident and stop paying attention when supervision is required.",
+          "To ensure safe use, companies should test self-driving systems thoroughly in complex real-world conditions and provide clear emergency controls. Governments should establish strict safety standards and require detailed accident reports. Drivers must also understand the limits of the technology and remain ready to take control. Autonomous driving can make roads safer only when safety is placed above speed of development and commercial interests."
+        ],
+        "essayZh": [
+          "自动驾驶有可能提高道路安全性。自动驾驶系统不会疲劳、分心或醉酒，而且能够比人类更快地对突发危险作出反应。它们还能始终如一地遵守交通规则，并可能减少造成许多事故的人为失误。",
+          "然而，这项技术仍然伴随着严重风险。传感器可能在恶劣天气中失效，也可能无法识别异常物体。软件错误、网络攻击以及事故发生后责任不清，也都是令人担忧的重要问题。此外，当仍需要人工监督时，驾驶员可能变得过于自信，从而不再注意路况。",
+          "为确保安全使用，企业应在复杂的真实环境中对自动驾驶系统进行全面测试，并提供清晰的应急控制措施。政府应制定严格的安全标准，并要求提交详细的事故报告。驾驶员也必须了解这项技术的局限，并随时准备接管车辆。只有把安全置于开发速度和商业利益之上，自动驾驶才能让我们的道路更安全。"
+        ]
+      },
+      {
+        "id": "sample2",
+        "label": "第二篇  人工智能：助手还是威胁？",
+        "topic": "人工智能：助手还是威胁？",
+        "title": "Artificial Intelligence: A Helper or a Threat?",
+        "prompt": "Directions: For this part, you are required to write an essay.\nFor this part, you are required to write an essay on the topic “Artificial intelligence: a helper or a threat?” You should write at least 150 words but no more than 200 words. Your essay may cover:",
+        "points": [
+          "the benefits AI brings to people's work and life;",
+          "the risks or challenges it may create;",
+          "how humans should respond to the rise of AI."
+        ],
+        "translationTitle": "人工智能：助手还是威胁？",
+        "essay": [
+          "Artificial intelligence can be a powerful helper in both work and daily life. It can automate repetitive tasks, analyze large amounts of information quickly, and help people make better decisions. In medicine, education, and business, AI may save time and allow workers to focus on more creative tasks.",
+          "However, AI also creates significant risks. It may replace some jobs, widen inequality, and raise serious privacy concerns. In addition, biased data or irresponsible use could lead to unfair decisions, while overreliance on AI may weaken human skills and judgment.",
+          "Therefore, humans should treat AI as a tool rather than a substitute for human responsibility. Governments should establish clear rules for data protection and accountability. Companies should test AI systems carefully and explain how decisions are made. Individuals should also develop digital skills and use AI critically. With responsible development and sensible regulation, AI can become a helper that benefits society rather than a threat."
+        ],
+        "essayZh": [
+          "人工智能可以在工作和日常生活中成为强大的助手。它能够自动完成重复性任务，快速分析大量信息，并帮助人们做出更好的决策。在医疗、教育和商业领域，人工智能可以节省时间，让员工专注于更具创造性的任务。",
+          "然而，人工智能也带来了重大风险。它可能取代部分工作岗位，扩大不平等，并引发严重的隐私问题。此外，有偏见的数据或不负责任的使用可能导致不公平的决策，而对人工智能的过度依赖可能削弱人类的技能和判断力。",
+          "因此，人类应把人工智能视为一种工具，而不是人类责任的替代品。政府应制定明确的数据保护和问责规则。企业应认真测试人工智能系统，并解释决策是如何作出的。个人也应培养数字技能，并以批判性的态度使用人工智能。通过负责任的发展和合理的监管，人工智能可以成为造福社会的助手，而不是威胁。"
+        ]
+      }
     ]
   },
   "listening": {
