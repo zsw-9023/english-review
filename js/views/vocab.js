@@ -39,7 +39,7 @@ function questionHtml(unit, q, data) {
         <span class="small muted">第 ${q.n} 题</span>
         ${statusBadge}
       </div>
-      <div class="q-text">${qTextHtml(q.text)}</div>
+      <div class="q-text" data-lookup>${qTextHtml(q.text)}</div>
       ${isChoice
         ? `<div class="options">${q.options.map((o) => optionHtml(q, o)).join('')}</div>`
         : `<div class="q-input-row">
@@ -143,13 +143,14 @@ export function renderVocab(root, ctx) {
     return { unit, q: unit?.wordsAndPhrases?.questions.find((x) => x.n === Number(n)) };
   }
 
-  function showAnswerSlot(card, correct, html) {
+  function showAnswerSlot(card, correct, html, explanation) {
     const slot = card.querySelector('.answer-slot');
     slot.innerHTML = `
       <div class="answer-box ${correct ? 'ok' : 'bad'}">
         <span>${correct ? '✓' : '✗'}</span>
         <div class="grow">${html}</div>
       </div>
+      ${explanation ? `<div class="explain-box" data-lookup><div class="explain-title">解析</div>${esc(explanation)}</div>` : ''}
       <button type="button" class="btn ghost small" data-action="retry" style="margin-top:6px">再练一次</button>`;
   }
 
@@ -194,9 +195,9 @@ export function renderVocab(root, ctx) {
       setStatus(card, correct);
       refreshProgress(unitId);
       if (correct) {
-        showAnswerSlot(card, true, `回答正确 · 答案 <strong>${esc(q.answer)}. ${esc(q.answerText)}</strong>`);
+        showAnswerSlot(card, true, `回答正确 · 答案 <strong>${esc(q.answer)}. ${esc(q.answerText)}</strong>`, q.explanation);
       } else {
-        showAnswerSlot(card, false, `正确答案：<strong>${esc(q.answer)}. ${esc(q.answerText)}</strong><br><span class="small">你的选择：${esc(label)}. ${esc(chosen?.text || '')}</span>`);
+        showAnswerSlot(card, false, `正确答案：<strong>${esc(q.answer)}. ${esc(q.answerText)}</strong><br><span class="small">你的选择：${esc(label)}. ${esc(chosen?.text || '')}</span>`, q.explanation);
       }
       return;
     }
@@ -240,10 +241,10 @@ export function renderVocab(root, ctx) {
       setStatus(card, correct);
       refreshProgress(unitId);
       if (correct) {
-        showAnswerSlot(card, true, `回答正确 · 答案 <strong>${esc(q.answerText)}</strong>`);
+        showAnswerSlot(card, true, `回答正确 · 答案 <strong>${esc(q.answerText)}</strong>`, q.explanation);
       } else {
         showAnswerSlot(card, false,
-          `参考答案：<strong>${esc(q.answerText)}</strong><br><span class="small">${action === 'reveal-form' ? '已记入错题本，注意正确词形。' : `你的答案：${esc(raw)} · 注意正确词形。`}</span>`);
+          `参考答案：<strong>${esc(q.answerText)}</strong><br><span class="small">${action === 'reveal-form' ? '已记入错题本，注意正确词形。' : `你的答案：${esc(raw)} · 注意正确词形。`}</span>`, q.explanation);
       }
     }
   });

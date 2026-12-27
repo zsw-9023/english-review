@@ -5,9 +5,9 @@
 ## 内容来源
 
 - `data/course.json`：由 `理工篇考试内容.docx` 解析生成：
-  - Unit 1–3 课文原文 + 逐段参考译文（31 段）
-  - Language Focus：Words and phrases 共 20 题（含参考答案）
-  - Language Focus：Banked cloze 共 3 篇 × 10 空（词库带字母编号 + 参考答案）
+  - Unit 1–3 课文原文 + 逐段简明参考译文（31 段，按“简短易懂”重写）
+  - Language Focus：Words and phrases 共 20 题（含参考答案 + 整理解析）
+  - Language Focus：Banked cloze 共 30 空（含参考答案 + 逐空解析）
   - Unit Test Translation 中译英 3 段（题目 + 参考答案）
   - 写作 3 个主题（根据课文归纳）+ 主题词汇表达
 - `data/listening.json`：由 `英语视听说Unit1-4听力题目与答案.docx` 解析生成：
@@ -16,13 +16,16 @@
   - 13 组带平台听力原文，21 组带 Words & tips 词表
   - Viewing and Speaking：15 组视频任务（原题 + 视频，平台未公布答案，标为“视频自测”）
   - 媒体：15 个 MP3（约 28 MB）+ 8 个 480p MP4（约 59 MB），位于 `assets/audio/`、`assets/video/`
+- `data/explanations.json`：词汇与短语 20 题、选词填空 30 空的解析（自行整理，非官方）。
+- `data/simplified_zh.json`：31 段英译中参考译文的简明版。
+- 离线英汉词典：`data/ecdict.dat`（ECDICT 20,499 常用词，MIT；见 `data/DICT-LICENSE.txt`），由 `scripts/build_dict.py` 打包成 `js/dict-data.js`。
 - 阅读（Part III）：待添加课外六级练习（可选）。
 
 ## 功能
 
 - 首页：考试倒计时（在“我的”设置日期）、总进度、各模块入口、题型分值
-- 练习 → 词汇短语：U1 选择填空 / U2 适当形式填空 / U3 同义替换，自动判分与错题记录
-- 练习 → 选词填空：交互式填空，按考试要求显示“字母 + 单词”答题卡
+- 练习 → 词汇短语：U1 选择填空 / U2 适当形式填空 / U3 同义替换，自动判分、错题记录，答题后显示解析
+- 练习 → 选词填空：交卷后显示逐空解析
 - 练习 → 听力：
   - 按单元 / 题型（听力题、视频自测）筛选
   - 音频 / 视频播放、0.8× / 1.0× / 1.2× 倍速
@@ -32,7 +35,8 @@
 - 练习 → 阅读：导入后支持文章阅读、选择题、解析（当前待添加）
 - 课文精读：中英逐段对照、隐藏/显示译文、英文朗读（浏览器 TTS）、标记已读、跳转练翻译
 - 翻译：Part A 英译中（写译文/显示参考译文/掌握-模糊-不会自评）；Part B 中译英（草稿自动保存 + 词数统计 + 参考答案）
-- 写作：3 个主题要点、主题词汇、万能结构、作文草稿自动保存与词数统计
+- 写作：3 个主题要点、主题词汇、万能结构、2 篇参考范文、作文草稿自动保存与词数统计
+- 点词查词：所有英文正文/题干/原文/译文/范文/解析中，点击英文单词即弹出离线中文释义（处理词形变化、连字符复合词，可朗读）
 - 我的：考试日期、进度统计、错题本、安装到桌面、导出/导入 JSON 备份、清空进度
 - 离线：Service Worker 预缓存全部页面、数据、脚本；安装到桌面后断网可用
 
@@ -112,7 +116,12 @@ js/data.js             打包后的课程与听力数据（自动生成）
 js/views/*.js          各页面（home/vocab/cloze/reading/translation/listening/reading-practice/writing/me）
 data/course.json       理工篇结构化题库
 data/listening.json    听力结构化题库
-scripts/               解析、转码、打包脚本
+data/writing_samples.json 写作参考范文
+data/explanations.json 词汇与选词填空解析
+data/simplified_zh.json 简明版英译中参考译文
+data/ecdict.dat        离线英汉词典源数据（ECDICT 常用 20,499 词）
+js/dict.js / js/dict-data.js 点词查词模块与打包后的词典
+scripts/               解析、词典打包、转码、打包脚本
 icons/                 PWA 图标
 ```
 

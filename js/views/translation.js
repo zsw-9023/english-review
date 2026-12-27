@@ -59,7 +59,7 @@ export function renderTranslation(root, ctx) {
               ? `<span class="badge ${GRADE_BADGE[rec.grade]}" data-grade-badge>${GRADE_LABEL[rec.grade]}</span>`
               : '<span class="badge plain" data-grade-badge>未自评</span>'}
           </div>
-          <div class="para-en">${esc(p.en)}</div>
+          <div class="para-en" data-lookup>${esc(p.en)}</div>
           <div class="row wrap" style="gap:8px">
             <button type="button" class="btn small soft" data-action="toggle-draft">${icon('pen')}写译文</button>
             <button type="button" class="btn small" data-action="reveal">${icon('eye')}显示参考译文</button>
@@ -70,7 +70,7 @@ export function renderTranslation(root, ctx) {
           </div>
           <div class="reveal-box hidden" data-reveal>
             <div class="field-label" style="margin-bottom:4px">参考译文</div>
-            <div>${esc(p.zh)}</div>
+            <div data-lookup>${esc(p.zh)}</div>
           </div>
           <div class="row between wrap" style="gap:8px">
             <span class="small muted">对照后自评</span>
@@ -194,10 +194,10 @@ export function renderTranslation(root, ctx) {
           <span class="eyebrow">Unit ${unit.number} · Unit Test Translation</span>
           <span class="badge ${rec.grade ? GRADE_BADGE[rec.grade] : 'plain'}" data-grade-badge>${rec.grade ? GRADE_LABEL[rec.grade] : '未自评'}</span>
         </div>
-        <div class="q-text">${esc(unit.translation.instruction || 'Translate the following paragraph into English.')}</div>
+        <div class="q-text" data-lookup>${esc(unit.translation.instruction || 'Translate the following paragraph into English.')}</div>
         <div class="reveal-box" style="border-style:solid;background:var(--surface)">
           <div class="field-label" style="margin-bottom:4px">题目（中文）</div>
-          <div style="font-size:15px;line-height:1.8">${esc(unit.translation.zh)}</div>
+          <div style="font-size:15px;line-height:1.8" data-lookup>${esc(unit.translation.zh)}</div>
         </div>
         <div>
           <div class="row between" style="margin-bottom:6px">
@@ -211,7 +211,7 @@ export function renderTranslation(root, ctx) {
         </div>
         <div class="reveal-box hidden" data-reveal>
           <div class="field-label" style="margin-bottom:4px">参考答案</div>
-          <div class="prose-en">${esc(unit.translation.en)}</div>
+          <div class="prose-en" data-lookup>${esc(unit.translation.en)}</div>
         </div>
         <div class="row between wrap" style="gap:8px">
           <span class="small muted">对照后自评</span>

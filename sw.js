@@ -1,5 +1,5 @@
 /* Service worker: app shell offline-first, with bounded network-first updates for text assets. */
-const VERSION = 'v4';
+const VERSION = 'v5';
 const CACHE = `orca-exam-${VERSION}`;
 const CORE = [
   './',
@@ -10,6 +10,8 @@ const CORE = [
   './js/ui.js',
   './js/store.js',
   './js/data.js',
+  './js/dict.js',
+  './js/dict-data.js',
   './js/views/home.js',
   './js/views/vocab.js',
   './js/views/cloze.js',

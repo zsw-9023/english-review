@@ -30,8 +30,8 @@ export function renderReading(root, ctx) {
           <span class="para-num">PARAGRAPH ${p.n}</span>
           <span class="badge plain">${p.en.match(/[A-Za-z][A-Za-z'-]*/g)?.length || 0} words</span>
         </div>
-        <div class="para-en">${esc(p.en)}</div>
-        <div class="para-zh ${showZh ? '' : 'hidden'}">${esc(p.zh)}</div>
+        <div class="para-en" data-lookup>${esc(p.en)}</div>
+        <div class="para-zh ${showZh ? '' : 'hidden'}" data-lookup>${esc(p.zh)}</div>
         <div class="para-tools">
           <div class="row" style="gap:6px">
             <button type="button" class="icon-btn" data-action="speak" data-n="${p.n}" aria-label="朗读第 ${p.n} 段">${icon('volume')}</button>
@@ -63,7 +63,7 @@ export function renderReading(root, ctx) {
     <section class="card">
       <div class="article-head">
         <div class="eyebrow">Unit ${unit.number} · ${esc(unit.title)}</div>
-        <h2 class="article-title">${esc(unit.reading.title)}</h2>
+        <h2 class="article-title" data-lookup>${esc(unit.reading.title)}</h2>
         <div class="small muted">${paras.length} 段 · 约 ${wordCount(paras)} 词</div>
       </div>
       <div class="progress-line" style="margin-top:12px" data-read-wrap>
@@ -72,7 +72,7 @@ export function renderReading(root, ctx) {
       </div>
       <div class="row between" style="margin-top:12px">
         <button type="button" class="btn small soft" data-action="toggle-zh">${icon(showZh ? 'eyeOff' : 'eye')}<span>${showZh ? '隐藏中文译文' : '显示中文译文'}</span></button>
-        <span class="small muted">译文来自 U 校园参考译文</span>
+        <span class="small muted">点英文单词可查词</span>
       </div>
     </section>
 

@@ -287,12 +287,12 @@ function renderDetail(root, ctx, data, sets, active) {
       </div>
     </section>
 
-    ${active.direction ? `<section class="card soft"><div class="small muted" style="line-height:1.75">${esc(active.direction)}</div></section>` : ''}
+    ${active.direction ? `<section class="card soft"><div class="small muted" style="line-height:1.75" data-lookup>${esc(active.direction)}</div></section>` : ''}
 
     ${(words.length || names.length) ? `
       <details class="card fold">
         <summary>Words & tips · 词表与专有名词</summary>
-        <div style="margin-top:10px;display:flex;flex-direction:column;gap:6px">
+        <div style="margin-top:10px;display:flex;flex-direction:column;gap:6px" data-lookup>
           ${words.map((w) => `<div class="kv" style="display:flex;gap:10px"><span class="usage-word" style="flex:none">${esc(w.term)}</span><span class="small muted" style="flex:1">${esc(w.meaning)}</span></div>`).join('')}
           ${names.length ? `<div class="eyebrow" style="margin-top:6px">Proper names</div>${names.map((w) => `<div class="kv" style="display:flex;gap:10px"><span class="usage-word" style="flex:none">${esc(w.term)}</span><span class="small muted" style="flex:1">${esc(w.meaning)}</span></div>`).join('')}` : ''}
         </div>
@@ -302,7 +302,7 @@ function renderDetail(root, ctx, data, sets, active) {
       <section class="card">
         <div class="section-title" style="margin-bottom:8px"><span>原题 · 自测</span><span class="badge plain">无标准答案</span></div>
         <div class="small muted" style="margin-bottom:10px">${esc(active.note || '平台未公布标准答案，观看视频后自测。')}</div>
-        <div style="white-space:pre-wrap;font-size:14.5px;line-height:1.9">${esc(active.rawStudy || '')}</div>
+        <div style="white-space:pre-wrap;font-size:14.5px;line-height:1.9" data-lookup>${esc(active.rawStudy || '')}</div>
       </section>
     ` : isQA ? `
       <div class="section-title"><span>简答题</span><span class="section-sub">先自己作答，再展开参考答案</span></div>
@@ -310,10 +310,10 @@ function renderDetail(root, ctx, data, sets, active) {
         ${notes.map((n, i) => `
           <article class="card q-card">
             <div class="q-meta"><span class="small muted">第 ${i + 1} 题</span><span class="badge plain">简答</span></div>
-            <div class="q-text">${esc(n.prompt)}</div>
+            <div class="q-text" data-lookup>${esc(n.prompt)}</div>
             <details class="fold">
               <summary>查看参考答案</summary>
-              <div class="reveal-box" style="margin-top:8px">${esc(n.answer)}</div>
+              <div class="reveal-box" style="margin-top:8px" data-lookup>${esc(n.answer)}</div>
             </details>
           </article>`).join('')}
       </div>
@@ -323,7 +323,7 @@ function renderDetail(root, ctx, data, sets, active) {
         <details class="card fold">
           <summary>平台参考答案（开放式题目）</summary>
           <div style="margin-top:10px" class="stack">
-            ${notes.map((n) => `<div><div class="field-label">${esc(n.prompt)}</div><div class="reveal-box">${esc(n.answer)}</div></div>`).join('')}
+            ${notes.map((n) => `<div><div class="field-label" data-lookup>${esc(n.prompt)}</div><div class="reveal-box" data-lookup>${esc(n.answer)}</div></div>`).join('')}
           </div>
         </details>` : ''}
     `}
@@ -331,7 +331,7 @@ function renderDetail(root, ctx, data, sets, active) {
     ${transcript ? `
       <details class="card fold" ${isQA ? '' : 'hidden'} data-transcript-wrap>
         <summary>查看听力原文</summary>
-        <div class="small" style="margin-top:10px;line-height:1.85;white-space:pre-wrap">${esc(transcript)}</div>
+        <div class="small" style="margin-top:10px;line-height:1.85;white-space:pre-wrap" data-lookup>${esc(transcript)}</div>
       </details>` : ''}
   `;
 
@@ -384,7 +384,7 @@ function renderDetail(root, ctx, data, sets, active) {
     if (type === 'fill') {
       const parts = String(q.prompt || '').split(/_{2,}/);
       const blanks = parts.length - 1;
-      body = `<div class="q-text">${parts.map((p, i) => {
+      body = `<div class="q-text" data-lookup>${parts.map((p, i) => {
         const hint = q.answers?.[i];
         const hintText = Array.isArray(hint) ? (Array.isArray(hint[0]) ? hint[0][0] : hint[0]) : (hint || '');
         const w = Math.max(80, Math.min(200, 36 + String(hintText).length * 11));
@@ -392,7 +392,7 @@ function renderDetail(root, ctx, data, sets, active) {
       }).join('')}</div>`;
     } else {
       const opts = parseOptions(q);
-      body = `<div class="q-text">${esc(q.prompt || q.question || '')}</div>
+      body = `<div class="q-text" data-lookup>${esc(q.prompt || q.question || '')}</div>
         <div class="options">
           ${opts.map((o) => `<button type="button" class="option" data-opt="${esc(o.label)}" ${submitted ? 'disabled' : ''}>
             <span class="opt-label">${esc(o.label)}</span><span class="opt-text">${esc(o.text)}</span>

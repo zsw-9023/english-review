@@ -120,7 +120,8 @@ export function renderMe(root) {
           <div class="section-title" style="margin-bottom:6px">关于</div>
           <div class="small muted" style="line-height:1.8">
             内容来自《卓越研究生英语（理工篇）综合教程1》Unit 1–3 期末复习资料。<br>
-            听力素材状态：${(data.listening?.sets || []).length ? `已导入 ${data.listening.sets.length} 组` : '待导入（Unit 1–4 视听说）'}。<br>
+            听力素材：${(data.listening?.sets || []).length ? `${data.listening.sets.length} 组（含 ${data.listening.sets.filter((x) => x.ungraded).length} 组视频自测）` : '待导入（Unit 1–4 视听说）'}。<br>
+            离线英汉词典：ECDICT 常用词库（20,499 词，MIT License），点英文单词即可查词。<br>
             所有数据仅保存在本机，不联网上传。
           </div>
         </section>

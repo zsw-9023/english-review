@@ -14,6 +14,22 @@ def load(name, default):
 
 course = json.loads((DATA / "course.json").read_text(encoding="utf-8"))
 
+# Merge explanations (only Words & phrases + Banked cloze)
+explanations = load("explanations.json", {})
+for unit in course.get("units", []):
+    for q in unit.get("wordsAndPhrases", {}).get("questions", []):
+        q["explanation"] = explanations.get("vocab", {}).get(f"{unit['id']}:{q['n']}", "")
+    for b in unit.get("bankedCloze", {}).get("blanks", []):
+        b["explanation"] = explanations.get("cloze", {}).get(f"{unit['id']}:{b['n']}", "")
+
+# Use simplified Chinese translations for reading paragraphs (English->Chinese reference answers)
+simplified = load("simplified_zh.json", {})
+for unit in course.get("units", []):
+    for para in unit.get("reading", {}).get("paragraphs", []):
+        key = f"{unit['id']}:{para['n']}"
+        if key in simplified:
+            para["zh"] = simplified[key]
+
 # Merge optional listening sets
 listening = load("listening.json", None)
 if listening:

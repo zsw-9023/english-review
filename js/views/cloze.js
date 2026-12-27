@@ -157,8 +157,8 @@ export function renderCloze(root, ctx) {
 
     html += `
       <div class="card">
-        <div class="small muted" style="margin-bottom:10px">${esc(cloze.instruction || '选词填空')}</div>
-        <div class="cloze-body">${bodyHtml()}</div>
+        <div class="small muted" style="margin-bottom:10px" data-lookup>${esc(cloze.instruction || '选词填空')}</div>
+        <div class="cloze-body" data-lookup>${bodyHtml()}</div>
       </div>
       <div class="card">
         <div class="section-title" style="margin-bottom:8px">
@@ -176,6 +176,16 @@ export function renderCloze(root, ctx) {
           <div class="answer-sheet">${answerSheetHtml()}</div>
           <div class="small muted" style="margin-top:10px">考试时答题卡只填字母，务必看清词库里的字母编号。</div>
         </div>
+        <details class="card fold">
+          <summary>逐空解析 · ${blanks.length} 空</summary>
+          <div class="stack" style="margin-top:12px;gap:8px">
+            ${blanks.filter((b) => b.explanation).map((b) => `
+              <div class="explain-item">
+                <div class="explain-title">${b.n}. ${esc(b.answer)}（${esc(b.letter)}）</div>
+                <div class="explain-box" data-lookup>${esc(b.explanation)}</div>
+              </div>`).join('')}
+          </div>
+        </details>
         <button type="button" class="btn primary block sticky-actions" data-action="retry">再做一次</button>`;
     } else {
       html += `

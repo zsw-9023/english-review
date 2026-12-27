@@ -73,7 +73,7 @@ export function renderWriting(root) {
           </div>
           <div>
             <div class="field-label">写作要点 / 可用论据</div>
-            <ul style="margin:0;padding-left:18px;display:flex;flex-direction:column;gap:4px;font-size:13.5px;line-height:1.65">
+            <ul style="margin:0;padding-left:18px;display:flex;flex-direction:column;gap:4px;font-size:13.5px;line-height:1.65" data-lookup>
               ${(t.points || []).map((p) => `<li>${esc(p)}</li>`).join('')}
             </ul>
           </div>
@@ -108,22 +108,22 @@ export function renderWriting(root) {
             <div class="stack" style="margin-top:12px">
               <div>
                 <div class="eyebrow">题目</div>
-                <div class="q-text" style="font-size:15.5px;margin-top:2px">${esc(sm.title)}</div>
+                <div class="q-text" style="font-size:15.5px;margin-top:2px" data-lookup>${esc(sm.title)}</div>
               </div>
-              ${sm.prompt ? `<div class="small muted" style="line-height:1.75;white-space:pre-wrap">${esc(sm.prompt)}</div>` : ''}
+              ${sm.prompt ? `<div class="small muted" style="line-height:1.75;white-space:pre-wrap" data-lookup>${esc(sm.prompt)}</div>` : ''}
               ${(sm.points || []).length ? `<div>
                 <div class="field-label">写作要点</div>
-                <ul style="margin:0;padding-left:18px;display:flex;flex-direction:column;gap:3px;font-size:13.5px;line-height:1.65">
+                <ul style="margin:0;padding-left:18px;display:flex;flex-direction:column;gap:3px;font-size:13.5px;line-height:1.65" data-lookup>
                   ${sm.points.map((p) => `<li>${esc(p)}</li>`).join('')}
                 </ul>
               </div>` : ''}
               <div>
                 <div class="field-label">范文 · ${wc} words</div>
-                <div class="prose-en" style="white-space:pre-wrap;line-height:1.8">${esc(en)}</div>
+                <div class="prose-en" style="white-space:pre-wrap;line-height:1.8" data-lookup>${esc(en)}</div>
               </div>
               <details class="fold">
                 <summary>参考译文</summary>
-                <div class="small" style="margin-top:8px;line-height:1.8;white-space:pre-wrap">${esc(zh)}</div>
+                <div class="small" style="margin-top:8px;line-height:1.8;white-space:pre-wrap" data-lookup>${esc(zh)}</div>
               </details>
             </div>
           </details>`;

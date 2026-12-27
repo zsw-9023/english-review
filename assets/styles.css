@@ -395,3 +395,40 @@ details.fold[open] summary::after { content: "－"; }
 .score-hero { display: flex; align-items: baseline; gap: 6px; }
 .score-hero b { font-size: 34px; line-height: 1; font-weight: 800; }
 .sticky-actions { position: sticky; bottom: calc(var(--tabbar-h) + 8px + env(safe-area-inset-bottom)); z-index: 20; }
+
+/* explanations */
+.explain-box {
+  background: var(--surface-2);
+  border-left: 3px solid var(--accent);
+  border-radius: 9px;
+  padding: 9px 11px;
+  font-size: 13px;
+  line-height: 1.75;
+  color: var(--text);
+  white-space: pre-line;
+  word-break: break-word;
+}
+.explain-title { font-size: 12.5px; font-weight: 750; color: var(--muted); margin-bottom: 4px; }
+.explain-item + .explain-item { margin-top: 10px; }
+.explain-item .explain-box { margin-top: 4px; }
+
+/* dictionary sheet */
+.dict-backdrop {
+  position: fixed; inset: 0; z-index: 120;
+  background: rgba(15, 23, 19, .28);
+  display: flex; align-items: flex-end; justify-content: center;
+}
+.dict-sheet {
+  width: 100%; max-width: 600px; max-height: 70vh; overflow-y: auto;
+  background: var(--surface);
+  border-radius: 22px 22px 0 0;
+  border: 1px solid var(--line); border-bottom: 0;
+  padding: 18px 18px calc(18px + env(safe-area-inset-bottom));
+  box-shadow: 0 -10px 34px rgba(0, 0, 0, .18);
+  animation: dictUp .16s ease-out;
+}
+@keyframes dictUp { from { transform: translateY(14px); opacity: 0; } to { transform: none; opacity: 1; } }
+.dict-head { display: flex; align-items: flex-start; justify-content: space-between; gap: 10px; }
+.dict-word { font-family: Georgia, "Times New Roman", serif; font-size: 24px; font-weight: 750; line-height: 1.25; word-break: break-word; }
+.dict-def { margin-top: 12px; font-size: 15px; line-height: 1.9; white-space: pre-line; word-break: break-word; }
+[data-lookup] { -webkit-touch-callout: none; }

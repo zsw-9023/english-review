@@ -8,6 +8,7 @@ import { renderListening } from './views/listening.js';
 import { renderReadingPractice } from './views/reading-practice.js';
 import { renderWriting } from './views/writing.js';
 import { renderMe } from './views/me.js';
+import { initDictionary } from './dict.js';
 
 const ROUTES = {
   '/': renderHome,
@@ -109,6 +110,7 @@ let started = false;
 function startApp() {
   if (started) return;
   started = true;
+  initDictionary();
   renderTabbar();
   if (!location.hash) location.hash = '#/';
   handleRoute();

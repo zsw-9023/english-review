@@ -14,49 +14,49 @@ window.COURSE_DATA = {
             "n": 1,
             "section": "",
             "en": "Several years ago, the hype about \"self-driving\" cars reached a peak. At that time, virtually every major motor vehicle manufacturer and high-tech company predicted widespread deployment of automated driving systems (ADS) by the 2020s, which would purportedly lead to the rapid obsolescence of conventional human driving.",
-            "zh": "几年前，围绕“自动驾驶”汽车的炒作达到顶峰。当时，几乎所有大型机动车制造商和高科技公司都曾预测，自动驾驶系统（ADS）将在21世纪20年代得到广泛应用，并据称会导致传统人工驾驶迅速过时。"
+            "zh": "几年前，自动驾驶汽车被炒得很热。当时，几乎所有大型车企和科技公司都预测，ADS会在21世纪20年代广泛使用，并称人工驾驶会很快过时。"
           },
           {
             "n": 2,
             "section": "",
             "en": "With the benefit of hindsight, it has become obvious that the prevailing view during that period was false, with no more than a handful of advanced prototype vehicles having been driven on public roads without the need for onboard safety drivers. The term self-driving has lost its original intended meaning because the driving assistance feature on the cars that have been labeled \"full self-driving\" cannot maneuver without constant human supervision. Recently, the major companies that have invested most heavily in ADS have started to make public statements, tempering their earlier optimism by pointing out that the rollout of automated driving would be incremental, beginning with operations under constrained conditions in tightly restricted locations. They have learned that the technical requirements to support the widespread use of the technology are far more complicated than they originally envisioned. The inherent complexity of the driving task makes it difficult for automated systems to accurately perceive the driving environment, anticipate the actions of other road users, and recognize and respond to traffic hazards.",
-            "zh": "事后看来，当时的主流观点显然并不正确：真正能够在公共道路上行驶且无需车内安全驾驶员的高级原型车不过寥寥数辆。“自动驾驶”一词已失去其原本的含义，因为那些被标为“完全自动驾驶”的汽车，其驾驶辅助功能仍离不开持续的人工监控。最近，在自动驾驶系统领域投入最多的几家主要公司开始公开发声，不再像早先那样乐观。它们指出，自动驾驶的推广将是一个渐进过程，起初只会在严格限定的地点、受限条件下开展运营。这些公司已经认识到，支持该技术广泛应用的技术要求远比它们最初设想的复杂。驾驶任务本身固有的复杂性，使自动驾驶系统难以准确感知驾驶环境、预判其他道路使用者的行动，并识别和应对交通危险。"
+            "zh": "事后看，当时的主流观点显然错了：能在公共道路上行驶、且无需车内安全员的高级原型车寥寥无几。“自动驾驶”已偏离原意，因为标着“完全自动驾驶”的汽车，其辅助功能仍离不开持续的人工监控。最近，投资ADS最多的几家公司开始公开表态，不再像以前那么乐观，说推广会循序渐进，先从限制严格、条件受限的地点开始。他们发现，支持广泛应用的技术要求远比最初设想的复杂。驾驶任务本身很复杂，ADS很难准确感知环境、预判其他道路使用者的行动，并识别和应对交通危险。"
           },
           {
             "n": 3,
             "section": "",
             "en": "Like children learning to control their own movements, ADS need to learn to crawl before they can walk and to walk before they can run. This is why they first have to be implemented and perfected in simple environments before tackling unpredictable road users or operating in adverse weather conditions. As a result, the automated movement of goods – automated driving of heavy trucks on long-haul interstate routes – has become an area where ADS are being deployed more frequently. Long-haul trucking operations on interstate highways face simpler traffic and roadway infrastructure conditions, particularly if the origin and destination points for the automated trips are directly connected to limited-access highways. In contrast, ride-hailing services share rides in dense urban areas. Those are the places that are the most technologically challenging for ADS.",
-            "zh": "就像儿童学习控制自己的动作一样，自动驾驶系统必须先学会爬，再学会走，然后才能跑。因此，它们必须先在简单环境中得到应用并不断完善，之后才能应对行为难以预测的道路使用者或在恶劣天气条件下运行。正因如此，在长途州际线路上自动运输重型货物——即重型卡车的自动驾驶——已成为自动驾驶系统更常部署的领域。州际公路上的长途货运作业面临的交通和道路基础设施条件较为简单，尤其是当自动运输的起点和终点都与限制出入的高速公路直接相连时。相比之下，网约车服务要在人口密集的城市地区提供共享出行。这些地方对自动驾驶系统而言在技术上最具挑战性。"
+            "zh": "像孩子学动作一样，ADS要先会“爬”，再会“走”，最后才能“跑”。所以它必须先在简单环境中应用和完善，然后才能应对行为难测的道路使用者，或在恶劣天气下运行。正因如此，在长途州际公路上自动运输重型货物（即重型卡车自动驾驶）成了ADS更常应用的领域：那里的交通和道路设施条件更简单，尤其当起点和终点都直接连接限制出入的高速公路时。相比之下，网约车要在人口密集的城市地区共享出行，这些地方对ADS的技术挑战最大。"
           },
           {
             "n": 4,
             "section": "",
             "en": "To provide safe operations, ADS need to perceive the surrounding environment and establish where they are located using technology based on multiple basic physical principles. They need to deal with adverse conditions brought about by electromagnetic interference from electrical storms or nearby electrical equipment, low sun angles that can blind cameras, precipitation or smoke that diffuses light needed by imaging sensors, and cyberattacks that target any of the vehicle's sensors. Also needed is information about nearby infrastructure and the relative velocity of other moving objects in the vicinity. Data from all these sensors must be fused to accurately represent the area surrounding the vehicle and to isolate any faulty inputs.",
-            "zh": "为实现安全运行，自动驾驶系统需要感知周边环境，并利用基于多项基本物理原理的技术确定自身所处位置。它们需要应对多种不利条件，包括雷暴或附近电气设备造成的电磁干扰、可能使摄像头失明的低角度阳光、会使成像传感器所需光线发生散射的降水或烟雾，以及针对车辆任一传感器的网络攻击。此外，系统还需要掌握附近基础设施的信息，以及周边其他运动物体的相对速度。所有传感器的数据都必须经过融合，才能准确表示车辆周围区域，并分离出任何故障输入。"
+            "zh": "为安全运行，ADS要感知周围环境，并利用多种物理原理确定自身位置。它要应对各种不利条件：雷暴或附近电气设备造成的电磁干扰、可能让摄像头“失明”的低角度阳光、会使传感器光线散射的降水或烟雾，以及针对车辆传感器的网络攻击。它还需要附近基础设施信息和周围运动物体的相对速度。所有传感器数据必须融合，才能准确反映车辆周边情况，并找出故障输入。"
           },
           {
             "n": 5,
             "section": "",
             "en": "The sensor requirements and the data processing and storage associated with this level of environment sensing will make ADS technology expensive for the foreseeable future. These expenses are unavoidable if the technology is to replace the full range of a driver's skills without compromising safety. Such expenses also drive the business case for initial ADS deployment on commercial vehicle fleets that can be used throughout the day to generate revenue rather than operating only one or two hours a day like most private vehicles.",
-            "zh": "这种环境感知水平所需的传感器要求，以及相关的数据处理和存储需求，将使自动驾驶系统技术在可预见的未来仍十分昂贵。如果该技术要在不牺牲安全性的前提下全面替代驾驶员的各种技能，这些成本就无法避免。这类成本也促使企业更有理由首先将自动驾驶系统部署到商用车队中：商用车队可以全天使用以创造收入，而不像大多数私家车那样每天只运行一两个小时。"
+            "zh": "这种环境感知所需的传感器，以及相应的数据处理和存储，会让ADS技术在可预见的未来仍然昂贵。如果要让这项技术在不牺牲安全的前提下全面替代驾驶员的技能，这些成本就无法避免。这也促使企业更愿意先把ADS用于商用车队：车队可以全天运行来创造收入，不像大多数私家车每天只开一两个小时。"
           },
           {
             "n": 6,
             "section": "",
             "en": "Remote human support for automated driving is another important topic that has not received the level of public attention that it deserves. Virtually every developer of ADS without an onboard human driver expects to rely on humans at a fleet management center to help the system make tactical driving decisions when needed. The human assistant may compensate for hardware and software faults on the vehicles, but will primarily provide advice in challenging traffic situations such as navigating around obstacles that temporarily block the intended route of the vehicle and recognizing gestures of police officers directing traffic. Some developers are also considering remote driving capabilities, in which a human at a fleet management center would drive the vehicle for some portion of a trip that cannot be handled by the ADS. These remote support functions will be particularly important during the early years of ADS deployment as the technology is being refined.",
-            "zh": "自动驾驶的远程人工支持是另一个尚未获得应有公众关注的重要议题。几乎所有不配备车内人类驾驶员的自动驾驶系统开发商，都希望依靠车队管理中心的人类工作人员在需要时帮助系统做出战术性驾驶决策。人工助手可以弥补车辆硬件和软件故障，但其主要作用是在困难交通情形中提供建议，例如绕开暂时挡住车辆预定路线的障碍物，以及识别指挥交通的警察手势。一些开发商还在考虑远程驾驶功能，即由车队管理中心的人类驾驶员在行程中自动驾驶系统无法处理的部分接管车辆。在自动驾驶系统部署初期、技术仍在不断完善时，这些远程支持功能将尤为重要。"
+            "zh": "自动驾驶的远程人工支持是另一个重要话题，却没有得到应有的公众关注。几乎所有不配车内驾驶员的ADS开发商，都希望在需要时由车队管理中心的人员帮系统做战术决策。人工助手能弥补车辆的软硬件故障，但主要是在困难交通场景中给建议，比如绕开暂时挡住路线的障碍物，或识别交警手势。一些开发商还在考虑远程驾驶：行程中ADS处理不了的部分，由车队管理中心的人员驾驶。在ADS部署初期、技术还在完善时，这些远程支持会特别重要。"
           },
           {
             "n": 7,
             "section": "",
             "en": "ADS researchers and developers have worked on a variety of approaches to safety assurance, but are not close to reaching a consensus on the best option. The safety assurance challenges extend far beyond technological considerations but begin with the broader societal decision about how to determine \"how safe is safe enough\" for ADS to be put into public service. Relevant measures of safety need to be agreed upon for regulatory agencies and the general public to become comfortable with the public deployment of ADS. ADS developers also need to learn how to present their highly technical safety assessments in terms that can be understood clearly and accurately by regulators and public interest groups to earn trust and acceptance.",
-            "zh": "自动驾驶系统的研究人员和开发商已尝试多种安全保障方法，但尚未就最佳方案接近达成共识。安全保障挑战远不止技术层面的考量，还始于一个更广泛的社会决策：如何判定自动驾驶系统“多安全才算足够安全”，从而允许其投入公共服务。监管机构和公众需要就相关安全衡量标准达成一致，才能安心接受自动驾驶系统的公开部署。自动驾驶系统开发商还需要学会如何清晰、准确地向监管机构和公共利益团体说明高度专业化的安全评估，从而赢得信任与认可。"
+            "zh": "ADS研究人员和开发商尝试了多种安全保障方法，但远未就最佳方案达成共识。安全保障的挑战远不止技术层面，还涉及一个更广泛的社会决策：如何判定ADS“多安全才算足够安全”，才能投入公共服务。监管机构和公众需要就安全衡量标准达成一致，才敢放心接受公开部署。ADS开发商也要学会向监管机构和公共利益团体清楚、准确地说明高度专业化的安全评估，从而赢得信任和认可。"
           },
           {
             "n": 8,
             "section": "",
             "en": "Although some observers may perceive that \"the bloom is off the rose\" for automated driving in the current post-hype environment, the current situation actually marks a sign of progress. More realistic views of the opportunities and challenges for automated driving will motivate better-focused investments of resources and alignment of public perceptions with reality. We could expect some limited implementations of ADS such as automated long-haul trucking on low-density rural highways during the current decade. Automated urban and suburban ride-hailing services could become available on a limited basis as well, but the location-specific challenges to their deployment are sufficient that this is unlikely to reach a national scale soon.",
-            "zh": "尽管一些观察人士可能认为，在当前“后炒作”环境中，自动驾驶汽车已经“风光不再”，但当前局面实际上标志着一种进步。对自动驾驶机遇和挑战形成更现实的认识，将推动资源更有针对性地投入，并使公众认知与现实相协调。可以预期，在本十年内，自动驾驶系统将出现一些有限的应用，例如在低密度乡村公路上开展自动化长途货运。城市和郊区自动化网约车服务也可能以有限规模投入使用，但各地的部署挑战各不相同且相当突出，因此短期内不太可能在全国范围内普及。"
+            "zh": "一些观察人士可能认为，在如今的“后炒作”环境下，自动驾驶已“风光不再”，但当前局面其实标志着进步。更现实地看待自动驾驶的机遇和挑战，能让资源投入更有针对性，也让公众认知更贴近现实。可以预计，本十年内ADS会有一些有限应用，比如在低密度乡村公路上进行自动长途货运；城市和郊区的自动网约车也可能有限度地推出，但各地部署挑战突出，短期内难以在全国普及。"
           }
         ]
       },
@@ -87,7 +87,8 @@ window.COURSE_DATA = {
               }
             ],
             "answer": "A",
-            "answerText": "implemented"
+            "answerText": "implemented",
+            "explanation": "句意：该公司已将新的驾驶技术应用到即将推出的车型中，加入先进安全功能，以显著降低事故风险、提升整体驾驶体验。\nimplement 意为“实施、应用（技术/方案）”；imply 暗示，impress 给……留下深刻印象，impose 强加、征收，均不符合语境。"
           },
           {
             "n": 2,
@@ -111,7 +112,8 @@ window.COURSE_DATA = {
               }
             ],
             "answer": "C",
-            "answerText": "reach a consensus on"
+            "answerText": "reach a consensus on",
+            "explanation": "句意：科学家进行了数百次实验和研究来收集证据，并就这一驾驶辅助系统的稳定性达成共识。\nreach a consensus on 是固定搭配，表示“就……达成共识”；reach a high level of 达到……高水平，have expectations for 对……抱有期望，invest money in 投资于，都与“gather evidence and … stability”不搭。"
           },
           {
             "n": 3,
@@ -135,7 +137,8 @@ window.COURSE_DATA = {
               }
             ],
             "answer": "B",
-            "answerText": "compensate"
+            "answerText": "compensate",
+            "explanation": "句意：自动驾驶车辆使用先进传感器来弥补恶劣天气下能见度差的不足。\ncompensate for 意为“弥补、补偿”；promote 促进，apply 应用/申请，complement 补充、使完善（通常不接 for）。"
           },
           {
             "n": 4,
@@ -159,7 +162,8 @@ window.COURSE_DATA = {
               }
             ],
             "answer": "C",
-            "answerText": "vicinity"
+            "answerText": "vicinity",
+            "explanation": "句意：自动泊车功能让车辆搜索附近可用车位，并在无需人工干预的情况下自动泊入。\nin its vicinity 意为“在它附近”；community 社区，neighborhood 街区/邻里，distance 距离（in the distance 指“在远处”，不强调附近搜索）。"
           },
           {
             "n": 5,
@@ -183,7 +187,8 @@ window.COURSE_DATA = {
               }
             ],
             "answer": "D",
-            "answerText": "tactical"
+            "answerText": "tactical",
+            "explanation": "句意：自动驾驶车辆采用战术决策系统，综合考虑交通状况、天气条件和道路危险等因素，以确保安全高效的行驶。\ntactical 意为“战术的、策略性的”；chemical 化学的，technical 技术的，chronical 是 chronic（慢性的/长期的）的误拼，均不能修饰这里所说的决策系统。"
           },
           {
             "n": 6,
@@ -207,7 +212,8 @@ window.COURSE_DATA = {
               }
             ],
             "answer": "A",
-            "answerText": "adverse"
+            "answerText": "adverse",
+            "explanation": "句意：因恶劣天气或其他不利条件而调整或取消计划好的行程，令人遗憾。\nadverse conditions 意为“不利条件、恶劣条件”；advanced 先进的，adventurous 爱冒险的，appropriate 合适的。"
           }
         ]
       },
@@ -242,61 +248,71 @@ window.COURSE_DATA = {
             "n": 1,
             "answer": "deployment",
             "letter": "F",
-            "paragraph": 1
+            "paragraph": 1,
+            "explanation": "deployment（F）：句意“自动驾驶汽车的部署正分阶段进行”。the deployment of self-driving vehicles 作主语，deploy 的名词形式；与下文 phases、full automation 呼应。"
           },
           {
             "n": 2,
             "answer": "conventional",
             "letter": "D",
-            "paragraph": 1
+            "paragraph": 1,
+            "explanation": "conventional（D）：句意“从传统驾驶辅助场景开始，逐步走向完全自动化”。conventional driver assistance 传统驾驶辅助，与后文 full automation 形成对比。"
           },
           {
             "n": 3,
             "answer": "maneuvering",
             "letter": "I",
-            "paragraph": 1
+            "paragraph": 1,
+            "explanation": "maneuvering（I）：句意“随着自动驾驶基础设施不断改善，在复杂交通场景中操控/机动变得越来越容易”。maneuvering in complex traffic situations 是动名词短语作主语，maneuver 表示“操控、机动”。"
           },
           {
             "n": 4,
             "answer": "monitor",
             "letter": "J",
-            "paragraph": 1
+            "paragraph": 1,
+            "explanation": "monitor（J）：句意“自动驾驶车辆可以虚拟地监测交通状况，并检测恶劣天气和路况”。can 后接动词原形 monitor；monitor traffic conditions 监测交通状况。"
           },
           {
             "n": 5,
             "answer": "regulatory",
             "letter": "M",
-            "paragraph": 2
+            "paragraph": 2,
+            "explanation": "regulatory（M）：句意“中国政府出台了相关监管政策”。regulatory policies 监管政策；与下一句的 regulatory policies 直接复现呼应。"
           },
           {
             "n": 6,
             "answer": "tactical",
             "letter": "O",
-            "paragraph": 2
+            "paragraph": 2,
+            "explanation": "tactical（O）：句意“这些监管政策为开发者技术适配提供战术性/具体指导”。tactical guidance 策略性指导；tactical 与 strategic 相对。"
           },
           {
             "n": 7,
             "answer": "sufficient",
             "letter": "N",
-            "paragraph": 2
+            "paragraph": 2,
+            "explanation": "sufficient（N）：句意“确保落实充分的安全措施，以保障用户利益”。sufficient safety measures 充分的安全措施；修饰 safety measures。"
           },
           {
             "n": 8,
             "answer": "anticipated",
             "letter": "B",
-            "paragraph": 3
+            "paragraph": 3,
+            "explanation": "anticipated（B）：句意“随着技术进步，预计自动驾驶汽车将在各行业广泛使用”。it is anticipated that… 是固定句型“预计……”，用过去分词。"
           },
           {
             "n": 9,
             "answer": "operate",
             "letter": "L",
-            "paragraph": 3
+            "paragraph": 3,
+            "explanation": "operate（L）：句意“确保自动驾驶技术足够成熟可靠，能在公共道路上安全运行”。operate safely on public roads；不定式 to operate。"
           },
           {
             "n": 10,
             "answer": "efficient",
             "letter": "G",
-            "paragraph": 4
+            "paragraph": 4,
+            "explanation": "efficient（G）：句意“让交通更高效、更安全、更环保”。more efficient, safer, and environmentally friendly 并列比较级；efficient 高效的。"
           }
         ],
         "answers": {
@@ -329,67 +345,67 @@ window.COURSE_DATA = {
             "n": 1,
             "section": "",
             "en": "A century ago, the average life expectancy was much lower than it is in many parts of the world today. Many children died young, and giving birth was one of the most dangerous things a woman would do. But thanks to vaccinations, antibiotics, sanitation, and better maternal care, we are now much more likely to die in old age than in our youth. An infant born today should live to see a 78th birthday.",
-            "zh": "一个世纪以前，世界许多地区的平均预期寿命远低于今天。许多儿童幼年夭折，生育是女性可能经历的最危险的事情之一。但得益于疫苗接种、抗生素、卫生设施和更好的孕产妇护理，如今我们更可能在年老时去世，而不是在年轻时去世。今天出生的婴儿应当能够活到78岁。"
+            "zh": "一个世纪前，许多地区的平均预期寿命远低于今天：很多孩子年幼夭折，生育也是女性最危险的事之一。但疫苗、抗生素、卫生设施和更好的孕产妇护理让我们更可能年老去世，而不是年轻去世。今天出生的婴儿应能活到78岁。"
           },
           {
             "n": 2,
             "section": "",
             "en": "The easy gains against the Grim Reaper have been won. Now, as people live to an increasingly older age, they confront two broad sets of forces that conspire to impose the ultimate human limit. First, each extra year we live means another year of accumulated damage to the body's cells and organs – damage that slower cellular-repair systems cannot quite fix. In addition, age is the biggest risk factor for common deadly ailments that researchers have been relatively powerless against, such as cancer, heart disease, and Alzheimer's.",
-            "zh": "人类在对抗死神方面取得的“容易成果”已经实现。如今，随着人们寿命越来越长，他们会面临两大类共同作用、最终限制人类寿命的力量。首先，我们每多活一年，就意味着身体的细胞和器官又多积累了一年的损伤，而较慢的细胞修复系统无法完全修复这些损伤。此外，对于研究人员一直相对无能为力的常见致命疾病，如癌症、心脏病和阿尔茨海默病，年龄是最大的风险因素。"
+            "zh": "人类对抗死神取得的“容易成果”已经实现。如今人们越活越久，会面对两类共同作用、最终限制寿命的力量。第一，每多活一年，身体的细胞和器官就多积累一年损伤，而较慢的细胞修复系统无法完全修复。此外，年龄是癌症、心脏病和阿尔茨海默病等常见致命病的最大风险因素，而研究人员对它们一直相对无力。"
           },
           {
             "n": 3,
             "section": "",
             "en": "Researchers looking to push the limits of human lifespan are thus asking: Which of these two forces should we bet our research money on? Is it a more effective strategy to attempt to slow the aging process or to fight individual diseases? In other words, do most of us die because we get old – or because we get sick?",
-            "zh": "因此，试图突破人类寿命极限的研究人员提出了一个问题：我们应当把研究经费押在这两种力量中的哪一种上？更有效的策略是设法延缓衰老过程，还是对抗一种种具体疾病？换言之，我们中的大多数人死亡，究竟是因为变老，还是因为患病？"
+            "zh": "因此，想突破人类寿命极限的研究人员在问：研究经费该押在哪一边？是延缓衰老过程，还是对抗一种种具体疾病更有效？换句话说，大多数人去世，是因为变老，还是因为生病？"
           },
           {
             "n": 4,
             "section": "",
             "en": "Scientists who support the anti-disease route argue that a piecemeal approach stands the best chance of pushing lifespan out past a century. According to an expert, if we can focus on the major causes of death – cancer, cardiovascular disease – if we can really conquer those diseases and replace parts of the body if they wear out, that is the best possible outcome. If we can continue to beat back cancer and heart disease and improve stem cell technologies, such as personalized, laboratory-grown tissues, we could reasonably expect to live relatively healthy lives to 100 – perhaps even 120 – in the not-too-distant future.",
-            "zh": "支持“对抗疾病”路线的科学家认为，采取逐个击破的方法最有可能把寿命延长到100岁以上。一位专家表示，如果我们能够聚焦主要死因——癌症和心血管疾病——真正攻克这些疾病，并在身体部件磨损时进行替换，那就是可能取得的最佳结果。如果我们能够继续遏制癌症和心脏病，并改进干细胞技术，例如在实验室中培养个性化组织，那么我们就有理由期待在不太遥远的未来相对健康地活到100岁，甚至可能活到120岁。"
+            "zh": "支持“对抗疾病”的科学家认为，逐个击破最有望把寿命延长到100岁以上。一位专家说，如果能聚焦主要死因——癌症和心血管疾病——并真正攻克它们，在身体部件磨损时进行替换，那就是最好的结果。如果能继续遏制癌症和心脏病，并改进干细胞技术（比如在实验室培养个性化组织），就有理由期待不久的将来相对健康地活到100岁，甚至120岁。"
           },
           {
             "n": 5,
             "section": "",
             "en": "Extending the active lifespan by this model requires that we figure out how to fix the body's naturally aging pieces. Scientists have already used stem cells to grow whole tracheae and jawbones. If research continues apace, as scientists in the field expect it will, tissues, organs, and bones to replace those that fail will soon no longer be science fiction. The small advances we are making in technology – in genetics, in stem cell research – are the kind of advances that are extending our lifespan.",
-            "zh": "按照这一模式延长“活跃寿命”，需要设法修复身体中自然老化的部件。科学家已经利用干细胞培育出完整的气管和下颌骨。如果研究按该领域科学家的预期继续快速推进，用于替换衰竭部位的组织、器官和骨骼很快就将不再是科幻小说。我们在遗传学和干细胞研究等技术领域取得的小步进展，正是延长人类寿命的那类进展。"
+            "zh": "按这种模式延长“活跃寿命”，关键是修复身体自然老化的部件。科学家已用干细胞培育出完整的气管和下颌骨。如果研究继续快速推进，替换衰竭部位的组织、器官和骨骼很快将不再是科幻。我们在遗传学和干细胞研究上的小进展，正是在延长寿命。"
           },
           {
             "n": 6,
             "section": "",
             "en": "Other researchers argue that we need to fight the aging process itself. Even if we are able to cure cancer, we will still experience heart problems or Alzheimer's – or at least macular degeneration. Similarly, regenerative medicine would solve problems only one organ at a time. A new esophagus would be a nice thing to have, but that hasn't influenced anything else.",
-            "zh": "另一些研究人员则主张，我们需要对抗衰老过程本身。即使我们能够治愈癌症，人们仍会遇到心脏问题或阿尔茨海默病，或者至少会遇到黄斑变性。同样，再生医学只能一次解决一个器官的问题。拥有一个新食管固然是好事，但这并未影响其他任何事情。"
+            "zh": "另一些研究人员主张，要对抗衰老过程本身。即使能治愈癌症，人们仍会遇到心脏问题、阿尔茨海默病，至少也会有黄斑变性。同样，再生医学一次只能解决一个器官的问题。换个新食管固然好，但不会影响其他方面。"
           },
           {
             "n": 7,
             "section": "",
             "en": "That state of affairs will not be so if we can retard the aging process at the molecular level. This approach would not target just one organ or system but the brain and body as a whole. University of Illinois Chicago (UIC) School of Public Health is launching a project to slow aging. They are aiming for an across-the-board healthy life extension of seven years, which might easily be achieved in the next decade or two. And because the risk of disease doubles every seven years or so, by slowing aging by seven years, we can cut disease risk roughly in half.",
-            "zh": "如果我们能够在分子层面延缓衰老过程，这种情况就不会再出现。这种方法针对的不只是某一个器官或系统，而是作为整体的大脑和身体。伊利诺伊大学芝加哥分校（UIC）公共卫生学院正在启动一个延缓衰老的项目。他们的目标是把健康寿命全面延长七年，而这在今后十年或二十年内或许很容易实现。由于患病风险大约每七年翻一番，如果把衰老速度延缓七年，我们就能将患病风险大致降低一半。"
+            "zh": "如果能在分子层面延缓衰老，情况就不同了。这种方法不只针对某个器官或系统，而是针对整个大脑和身体。伊利诺伊大学芝加哥分校（UIC）公共卫生学院正在启动延缓衰老的项目，目标是把健康寿命全面延长七年，未来一二十年或许不难实现。由于患病风险大约每七年翻一番，把衰老延缓七年，就能把患病风险大致减半。"
           },
           {
             "n": 8,
             "section": "",
             "en": "It has long been thought that the human body's natural, biological expiration date is about 85. By that time, our cells have typically suffered an insurmountable amount of oxidative stress – damage stemming from the production of oxygen free radicals that harm DNA, proteins, and other important cellular components. The UIC project is studying those rare super-long-lived individuals who have made it past 100 or 110 in good physical and mental health. These people might already be going through cellular aging at a slower pace, perhaps because their cells can better resist oxidative stress. Locating a genetic link for this slowdown might lead to the development of systemic anti-aging therapies.",
-            "zh": "长期以来，人们一直认为人体自然的生物学“保质期”约为85年。到那时，我们的细胞通常已经遭受了无法承受的氧化应激损伤——这种损伤源于氧自由基的产生，而氧自由基会损害DNA、蛋白质和其他重要的细胞成分。UIC的这个项目正在研究那些活过100岁或110岁、且身心仍然健康的超长寿人群。这些人可能已经以较慢的速度经历细胞衰老，也许是因为他们的细胞能够更好地抵抗氧化应激。找到与这种衰老减慢有关的遗传联系，或许能够推动全身性抗衰老疗法的开发。"
+            "zh": "长期以来，人们认为人体自然的生物学“保质期”约为85年。到那时，细胞通常已遭受难以承受的氧化应激损伤——氧自由基会损害DNA、蛋白质等重要细胞成分。UIC正在研究那些活过100岁或110岁、身心仍健康的超长寿人群。他们细胞衰老可能较慢，也许是因为细胞更能抵抗氧化应激。找到与这种衰老减慢有关的遗传联系，可能推动全身性抗衰老疗法的开发。"
           },
           {
             "n": 9,
             "section": "",
             "en": "A \"treatment\" for aging, beyond the usual healthy diet and exercise advice, might eventually come in the form of a pill. Yet developing something so complex as a compound that might help retard the body's aging process requires serious scientific effort. And that often means starting back at the molecular and mouse levels. One current candidate compound is rapamycin, which has been shown to extend lifespan in mice. Like many other proposed panaceas, however, rapamycin is not without drawbacks. The drug suppresses the immune system, making it not terribly desirable for a large-scale rollout anytime soon. Not everyone in the longevity field is expecting rapamycin to work as well in humans as it appears to work in rodents.",
-            "zh": "除了通常的健康饮食和运动建议之外，针对衰老的“治疗”最终也许会是服用一粒药丸。然而，要开发一种能够帮助延缓身体衰老过程的化合物，这类研究极为复杂，需要付出严肃的科学努力。这通常意味着要从分子和小鼠层面重新起步。雷帕霉素是当前的一种候选化合物，已被证明能够延长小鼠寿命。然而，与许多其他被提出的“万灵药”一样，雷帕霉素也并非没有缺点。这种药物会抑制免疫系统，因此短期内并不适合大规模推广。在长寿研究领域，并非所有人都认为雷帕霉素在人类身上的效果会像在啮齿动物身上一样好。"
+            "zh": "除了通常的健康饮食和运动建议，针对衰老的“治疗”最终也许是一粒药。但要开发能延缓身体衰老的化合物极为复杂，需要认真研究，往往要从分子和小鼠层面重新开始。目前候选化合物之一是雷帕霉素，已被证明能延长小鼠寿命。但像许多“万灵药”一样，它也有缺点：会抑制免疫系统，因此短期内不适合大规模推广。长寿研究领域也并非人人都认为它在人身上的效果会像在啮齿动物身上一样好。"
           },
           {
             "n": 10,
             "section": "",
             "en": "Ultimately, the most successful way to increase lifespan for the majority of people will likely be an all-of-the-above strategy. We are going to need better disease therapies, advances at the molecular level, regenerative medicine, and good old-fashioned healthy living.",
-            "zh": "归根结底，对大多数人而言，最成功的延长寿命方式很可能是“多管齐下”的策略。我们将需要更好的疾病疗法、分子层面的进展、再生医学，以及传统的健康生活方式。"
+            "zh": "归根结底，对大多数人来说，最成功的延寿方式很可能是“多管齐下”：更好的疾病疗法、分子层面的进展、再生医学，以及传统的健康生活方式。"
           },
           {
             "n": 11,
             "section": "",
             "en": "Even without any exceptional scientific breakthroughs in longevity and disease research, our plodding scientific progress – not to mention advances in health care and sanitation – continues to extend our lifespan. Average life expectancy worldwide increases by three months every year. That is not a bad return. With luck – and more hard work – those living a century from now will consider our life expectancy pitifully short.",
-            "zh": "即使长寿和疾病研究没有出现任何非同寻常的科学突破，我们缓慢而持续的科学进展——更不用说医疗保健和卫生方面的进步——仍在不断延长我们的寿命。全球平均预期寿命每年增加三个月。这样的回报并不算差。如果幸运的话——再加上更多艰苦努力——一个世纪后的人们会认为我们的预期寿命短得可怜。"
+            "zh": "即使长寿和疾病研究没有非凡突破，科学缓慢而持续的进步——更不用说医疗和卫生的进步——仍在延长我们的寿命。全球平均预期寿命每年增加三个月，回报并不差。如果幸运，再加上更多努力，一个世纪后的人们会认为我们的寿命短得可怜。"
           }
         ]
       },
@@ -412,56 +428,64 @@ window.COURSE_DATA = {
             "text": "Multiple factors can ________ to influence the outcome of a scientific experiment, including experimental conditions, measurement errors, and unexpected external factors.",
             "options": [],
             "answer": "conspire",
-            "answerText": "conspire"
+            "answerText": "conspire",
+            "explanation": "句意：多种因素可能共同作用，影响科学实验的结果，包括实验条件、测量误差和意外的外部因素。\nconspire to do sth 表示“共同促成、协力导致（某事）”，常指多个因素叠加；can 后接动词原形 conspire。"
           },
           {
             "n": 2,
             "text": "One of the key ________ of a healthy life is getting enough good sleep, as this can help prevent many diseases and health issues associated with aging.",
             "options": [],
             "answer": "components",
-            "answerText": "components"
+            "answerText": "components",
+            "explanation": "句意：健康生活的关键要素之一是获得充足良好的睡眠，因为这有助于预防许多与衰老相关的疾病和健康问题。\none of the key components of… 表示“……的关键组成部分之一”；component 要用复数 components。"
           },
           {
             "n": 3,
             "text": "The ________ treatment plan made by the doctor took into account my unique medical history and genes to ensure the most effective care.",
             "options": [],
             "answer": "personalized",
-            "answerText": "personalized"
+            "answerText": "personalized",
+            "explanation": "句意：医生制定的个性化治疗方案考虑了我的独特病史和基因，以确保最有效的治疗。\npersonalized treatment plan 意为“个性化治疗方案”；personalize 的过去分词形容词化。"
           },
           {
             "n": 4,
             "text": "The difference observed in the experimental results may ________ the subtle differences in the measurement techniques employed by different research groups.",
             "options": [],
             "answer": "stem from",
-            "answerText": "stem from"
+            "answerText": "stem from",
+            "explanation": "句意：实验结果中观察到的差异可能源于不同研究小组所采用测量技术的细微差别。\nstem from 意为“源于、由……造成”；may 后接动词原形 stem from。"
           },
           {
             "n": 5,
             "text": "Eating a balanced diet can prevent the body from ________ and support overall health.",
             "options": [],
             "answer": "wearing out",
-            "answerText": "wearing out"
+            "answerText": "wearing out",
+            "explanation": "句意：均衡饮食可以防止身体机能磨损衰退，并支持整体健康。\nwear out 意为“磨损、耗尽、使衰老”；prevent sb/sth from doing 中的 from 是介词，后接动名词 wearing out。"
           },
           {
             "n": 6,
             "text": "The significant improvement in public health over the past century can be largely attributed to advancements in ________ practices such as proper waste disposal.",
             "options": [],
             "answer": "sanitation",
-            "answerText": "sanitation"
+            "answerText": "sanitation",
+            "explanation": "句意：过去一个世纪公共卫生的显著改善，很大程度上可以归功于卫生设施与卫生措施的进步，例如妥善处理垃圾。\nsanitation practices 指“卫生措施/卫生设施”；sanitation 是名词，作定语。"
           },
           {
             "n": 7,
             "text": "Avoiding excessive alcohol consumption can ________ liver damage and promote better overall health.",
             "options": [],
             "answer": "retard",
-            "answerText": "retard"
+            "answerText": "retard",
+            "explanation": "句意：避免过量饮酒可以延缓肝损伤，促进整体健康。\nretard 意为“延缓、阻碍”；can 后接动词原形。注意 retard 是正式/书面用词，同义表达可用 delay、slow down。"
           },
           {
             "n": 8,
             "text": "Chronic stress can ________ your appetite, which is likely to lead to unhealthy eating patterns and affect your health.",
             "options": [],
             "answer": "suppress",
-            "answerText": "suppress"
+            "answerText": "suppress",
+            "explanation": "句意：长期压力会抑制食欲，这可能导致不健康的饮食模式并影响健康。\nsuppress 意为“抑制、压制”；suppress appetite 抑制食欲；can 后接动词原形。"
           }
         ]
       },
@@ -494,61 +518,71 @@ window.COURSE_DATA = {
             "n": 1,
             "answer": "longevity",
             "letter": "E",
-            "paragraph": 0
+            "paragraph": 0,
+            "explanation": "longevity（E）：句意“基因组成显著影响我们的寿命以及患某些疾病的可能性”。longevity 寿命、长寿；与 and potential for… 并列作 impacts 的宾语。"
           },
           {
             "n": 2,
             "answer": "professionals",
             "letter": "G",
-            "paragraph": 0
+            "paragraph": 0,
+            "explanation": "professionals（G）：句意“通过分析基因图谱，医疗专业人员可以制定精准治疗方案”。healthcare professionals 医疗专业人员；healthcare 作定语，professionals 用复数。"
           },
           {
             "n": 3,
             "answer": "maternal",
             "letter": "F",
-            "paragraph": 0
+            "paragraph": 0,
+            "explanation": "maternal（F）：句意“影响我们健康的另一要素是早期母亲护理的影响”。maternal care 母亲/孕产妇护理；maternal 母亲的。"
           },
           {
             "n": 4,
             "answer": "capability",
             "letter": "M",
-            "paragraph": 0
+            "paragraph": 0,
+            "explanation": "capability（M）：句意“这反过来影响个人日后建立健康关系和应对压力的能力”。the capability of doing sth 做某事的能力；后接 of establishing… and coping…。"
           },
           {
             "n": 5,
             "answer": "systemic",
             "letter": "B",
-            "paragraph": 0
+            "paragraph": 0,
+            "explanation": "systemic（B）：句意“这些选择凸显了先天与后天在决定整体健康方面的系统性关系”。systemic relationship 系统性/整体性关系；systemic 意为“系统的、全身的”，注意与 systematic（有条理的）区分。"
           },
           {
             "n": 6,
             "answer": "ultimately",
             "letter": "O",
-            "paragraph": 0
+            "paragraph": 0,
+            "explanation": "ultimately（O）：句意“……从而最终有助于更健康的生活”。ultimately 最终；副词修饰 contributing to。"
           },
           {
             "n": 7,
             "answer": "navigate",
             "letter": "J",
-            "paragraph": 1
+            "paragraph": 1,
+            "explanation": "navigate（J）：句意“当我们应对生活中的挑战时，保持身心平衡至关重要”。navigate life's challenges 应对/驾驭生活挑战；主语 we，一般现在时用原形 navigate。"
           },
           {
             "n": 8,
             "answer": "accumulate",
             "letter": "A",
-            "paragraph": 1
+            "paragraph": 1,
+            "explanation": "accumulate（A）：句意“每天累积的压力和责任会使身心紧张”。accumulate daily 日常积累；主语 pressures and responsibilities 为复数，谓语用原形 accumulate。"
           },
           {
             "n": 9,
             "answer": "exhaustion",
             "letter": "K",
-            "paragraph": 1
+            "paragraph": 1,
+            "explanation": "exhaustion（K）：句意“识别身心疲惫的迹象是第一步”。mental and physical exhaustion 身心俱疲；and 连接两个形容词修饰名词 exhaustion。"
           },
           {
             "n": 10,
             "answer": "suppressing",
             "letter": "I",
-            "paragraph": 2
+            "paragraph": 2,
+            "explanation": "suppressing（I）：句意“虽然压抑负面情绪短期内似乎有益……”。Although 引导让步状语从句，suppressing negative feelings 为动名词短语作主语；suppress 压抑、抑制。"
           }
         ],
         "answers": {
@@ -581,73 +615,73 @@ window.COURSE_DATA = {
             "n": 1,
             "section": "",
             "en": "In the 1980s, China was still in its early stage of AI research and development. Since then, China has worked hard to catch up and make it to the top tier of the world in AI publications, patents, as well as applications. Industry experts agree that China is an emerging pioneer in AI, making strides in filing patents and experimenting with the latest AI technologies to power practical industrial applications. Because of this trend, China has made enormous achievements in AI-empowered businesses, such as speech and image recognition applications.",
-            "zh": "20世纪80年代，中国的人工智能研发仍处于起步阶段。此后，中国奋力追赶，如今已在人工智能论文、专利及应用方面跻身世界前列。业内专家一致认为，中国是人工智能领域的新兴先锋，在申请专利、试验最新人工智能技术以推动实际工业应用方面取得了长足进步。受这一趋势推动，中国在语音识别和图像识别应用等人工智能赋能型业务领域取得了巨大成就。"
+            "zh": "20世纪80年代，中国人工智能研发还处于起步阶段。此后中国奋力追赶，如今在AI论文、专利和应用方面已跻身世界前列。业内专家认为，中国是AI领域的新兴先锋：在申请专利、试验最新AI技术以推动工业应用方面进步很大。受此推动，中国在语音和图像识别等AI赋能业务上成就巨大。"
           },
           {
             "n": 2,
             "section": "",
             "en": "According to an ongoing study on the impacts of AI technologies, China has made remarkable progress. Over the past decade, it has consistently been the leader in terms of the global share of AI journal publications, accounting for 39.8% in 2021. China also eclipses all other countries in filing AI patents and witnessed the establishment of over 1,300 newly funded AI companies from 2013 to 2022. Furthermore, China leads the world in industrial robot installations, capturing an impressive 51.8% global share in 2021.",
-            "zh": "根据一项正在进行的关于人工智能技术影响的研究，中国取得了显著进展。过去十年间，中国在全球人工智能期刊论文发表量占比方面始终保持领先，2021年达到39.8%。在人工智能专利申请方面，中国也超过了所有其他国家；2013年至2022年，中国有1300多家新获融资的人工智能公司成立。此外，中国在工业机器人安装量方面位居世界第一，2021年占全球份额高达51.8%。"
+            "zh": "一项持续进行的研究显示，中国在AI技术影响方面进展显著。过去十年，中国在AI期刊论文发表量上的全球占比一直领先，2021年达39.8%。中国在申请AI专利上超过了所有其他国家，2013至2022年间有1300多家新获融资的AI公司成立。此外，中国工业机器人安装量全球第一，2021年占全球份额51.8%。"
           },
           {
             "n": 3,
             "section": "",
             "en": "How was China able to leapfrog countries that had been working on this technology for much longer to build a world-leading AI research infrastructure in just a few decades? Here are three important factors.",
-            "zh": "中国是如何在短短几十年内后来居上，超过那些研究这项技术时间长得多的国家，建立起世界领先的人工智能研究基础设施的？这里有三个重要因素。"
+            "zh": "中国是如何在短短几十年里后来居上，超过研究这项技术更久的国家，建成世界领先的AI研究基础设施的？有三个重要因素。"
           },
           {
             "n": 4,
             "section": "The open-science nature of AI",
             "en": "AI is different from other technologies in a few significant ways. Unlike computer hardware or drug development, AI is open science. Typically, research in AI is often shared openly, and improvements often come from the virtuous cycle of users generating data and firms refining their products based on what they learn from that data. The open-science nature of AI is beneficial for latecomers to the industry like China, allowing them to catch up with forerunners and narrow the knowledge gap in a short period of time.",
-            "zh": "人工智能在几个重要方面不同于其他技术。与计算机硬件或药物开发不同，人工智能属于开放科学。通常情况下，人工智能研究会被公开共享，而改进往往来自一个良性循环：用户生成数据，企业则根据从这些数据中学到的内容改进产品。人工智能的开放科学属性有利于中国这样的行业后来者，使它们能够追赶先行者，并在短时间内缩小知识差距。"
+            "zh": "AI在几个重要方面不同于其他技术。与计算机硬件或药物开发不同，AI属于开放科学。研究通常公开共享，改进往往来自良性循环：用户产生数据，企业根据学到的内容改进产品。这种开放性有利于中国这样的后来者追赶先行者，在短时间内缩小知识差距。"
           },
           {
             "n": 5,
             "section": "",
             "en": "In addition, this nature of AI makes data and talent more significant than patents in AI research. Unlike traditional sectors such as pharmaceuticals or mobile communications, where a firm's position and profit streams are often protected by patents, the competitive advantages of AI companies often depend on their ability to compile a large database and develop domain-specific knowledge or applications around it faster than their competitors. Hence, data and computer science and engineering talent are the two most valuable assets in the AI era. Fortunately, China possesses an abundance of both. Its large population provides advantages in generating and utilizing big data, while its decades-long efforts to promote technology and engineering have yielded a rich supply of highly skilled computer scientists and engineers.",
-            "zh": "此外，人工智能的这一特性使数据和人才在人工智能研究中的重要性超过专利。在制药或移动通信等传统行业，企业的市场地位和利润来源通常受到专利保护；相比之下，人工智能公司的竞争优势往往取决于它们能否比竞争对手更快地汇集大型数据库，并在此基础上开发特定领域的知识或应用。因此，数据和计算机科学与工程人才是人工智能时代最有价值的两项资产。幸运的是，中国在这两方面都十分丰富。其庞大人口为生成和利用大数据提供了优势，而数十年来推动技术与工程发展的努力，也培养了大量高技能计算机科学家和工程师。"
+            "zh": "此外，AI的这一特性让数据和人才比专利更重要。制药、移动通信等传统行业的企业地位和利润常受专利保护；AI公司的优势则常取决于能否比对手更快汇集大型数据库，并据此开发特定领域的知识或应用。因此，数据和计算机科学与工程人才是AI时代最有价值的两项资产。幸运的是，中国两者都很丰富：庞大人口便于生成和利用大数据，数十年推动科技与工程发展的努力也培养了众多高技能计算机科学家和工程师。"
           },
           {
             "n": 6,
             "section": "A market conducive to AI",
             "en": "Given the crucial role of large data sets in AI innovation, it's undeniable that China's gigantic market size has contributed to its ability to catch up so rapidly in this field. The sheer volume of the market offers Chinese firms a unique opportunity to assemble big databases. For example, a ride-sharing platform processes thousands of terabytes of data, plans billions of routes, and handles millions of ride service requests each day.",
-            "zh": "鉴于大型数据集在人工智能创新中的关键作用，不可否认，中国庞大的市场规模为其在这一领域迅速追赶提供了助力。市场规模之大，为中国企业提供了汇集大型数据库的独特机会。例如，一个网约车平台每天处理数千太字节的数据，规划数十亿条路线，并处理数百万次出行服务请求。"
+            "zh": "由于大型数据集对AI创新至关重要，不可否认，中国庞大的市场规模帮助它在这一领域迅速追赶。市场规模之大，让中国企业有机会汇集大型数据库。例如，一个网约车平台每天处理数千太字节数据，规划数十亿条路线，处理数百万次出行请求。"
           },
           {
             "n": 7,
             "section": "",
             "en": "China's huge market not only provides advantages in big data, but also offers firms strong economic incentives to tackle technological challenges. For example, Chinese firms have recently made big strides in narrowing the gap regarding AI chipsets. This is partly attributed to China's enormous market, which brings large economies of scale to the information and communications technology (ICT) industry.",
-            "zh": "中国庞大的市场不仅在大数据方面带来优势，也为企业应对技术挑战提供了强大的经济激励。例如，中国企业近来在缩小人工智能芯片组差距方面取得了重大进展。这在一定程度上归功于中国巨大的市场，它为信息和通信技术（ICT）产业带来了显著的规模经济。"
+            "zh": "中国庞大的市场不仅在大数据上有优势，也给企业应对技术挑战提供了强大的经济激励。例如，中国企业近来在缩小AI芯片组差距上取得重大进展，这在一定程度上归功于巨大的市场为信息和通信技术（ICT）产业带来了规模经济。"
           },
           {
             "n": 8,
             "section": "",
             "en": "Aside from its enormous size, the Chinese market also exhibits significant variety and goes through rapid transformations. This creates a dynamic spectrum of opportunities for start-ups and established firms alike to explore different AI applications in different market segments at a fast pace. These types of market dynamics often help latecomers catch up, leading to the emergence of new products and ventures.",
-            "zh": "除了规模庞大，中国市场还呈现出显著的多样性，并经历着快速转型。这为初创企业和成熟企业创造了一系列动态机会，使其能够快速在不同细分市场中探索不同的人工智能应用。这类市场动态往往有助于后来者追赶，并催生新产品和新企业。"
+            "zh": "除了规模大，中国市场还非常多样，且变化迅速。这为初创企业和成熟企业都创造了大量动态机会，让它们快速在不同细分市场探索不同的AI应用。这种市场动态往往有助于后来者追赶，并催生新产品和新企业。"
           },
           {
             "n": 9,
             "section": "",
             "en": "Additionally, China's receptive market for AI-based products, coupled with a tendency for relatively fast product deployment, creates an environment that supports the rapid refinement of AI technologies as well as AI-powered products.",
-            "zh": "此外，中国对人工智能产品的接受度较高，加上产品部署相对较快，营造出一种有利于人工智能技术和人工智能产品快速迭代完善的环境。"
+            "zh": "此外，中国对AI产品的接受度较高，产品部署也较快，这有利于AI技术和产品快速迭代完善。"
           },
           {
             "n": 10,
             "section": "China's favorable regulatory environment",
             "en": "In recent years, China has implemented a number of policies to promote the development of AI, including \"Made in China 2025\", \"Action Outline for Promoting the Development of Big Data\", and \"Next Generation Artificial Intelligence Development Plan\". These policies aim to create an environment which is more compatible with innovation and investment in AI, thus providing boosts to the industry. Entrepreneurs are encouraged to develop new AI technologies and investors become more confident about allocating funding for these ventures. Moreover, knowing that their work can have a significant impact on society, researchers, more than ever, have the impetus to explore the possibilities of AI.",
-            "zh": "近年来，中国实施了一系列促进人工智能发展的政策，包括《中国制造2025》、《促进大数据发展行动纲要》和《新一代人工智能发展规划》。这些政策旨在营造更加适合人工智能创新和投资的环境，从而推动该行业发展。政策鼓励创业者开发新的人工智能技术，也让投资者对向这些企业配置资金更有信心。此外，研究人员深知自己的工作能够对社会产生重大影响，因此比以往任何时候都更有动力探索人工智能的可能性。"
+            "zh": "近年来，中国出台了一系列促进AI发展的政策，包括《中国制造2025》《促进大数据发展行动纲要》和《新一代人工智能发展规划》。这些政策旨在营造更适合AI创新和投资的环境，推动行业发展，鼓励创业者开发新技术，也让投资者更有信心投资这些企业。此外，研究人员深知自己的工作能对社会产生重大影响，因此比以往更有动力探索AI的可能性。"
           },
           {
             "n": 11,
             "section": "",
             "en": "The Chinese government has also recognized the importance of developing responsible AI. A professional committee under China's Ministry of Science and Technology has issued principles for next-generation AI governance, focusing on eight critical tenets: harmony, fairness, inclusion, privacy, security, shared responsibility, open cooperation, and agile governance. Moreover, the principles focus on the long-term development of AI and propose to carry out forecasting research, which can ensure that the development of AI in the conceivable future would benefit humanity, society, and ecology.",
-            "zh": "中国政府也认识到发展负责任的人工智能的重要性。中国科学技术部下属的一个专业委员会发布了下一代人工智能治理原则，重点关注八项关键准则：和谐、公平、包容、隐私、安全、共担责任、开放合作和敏捷治理。此外，这些原则着眼于人工智能的长期发展，并提出开展前瞻性研究，以确保人工智能在可预见未来的发展能够造福人类、社会和生态。"
+            "zh": "中国政府也重视发展负责任的AI。科技部下属的一个专业委员会发布了下一代AI治理原则，强调八项准则：和谐、公平、包容、隐私、安全、共担责任、开放合作和敏捷治理。这些原则还着眼AI的长期发展，提出开展前瞻性研究，确保AI在可预见未来的发展能造福人类、社会和生态。"
           },
           {
             "n": 12,
             "section": "",
             "en": "By many indicators, China has emerged as a global front runner in terms of AI technological development and market applications. Chinese companies have grasped the opportunity to grow quickly thanks to the governmental, market, and technological factors. They have therefore achieved significant accomplishments in AI research and development, registering patents, and testing cutting-edge AI technologies to drive industrial applications. This momentum is propelling China to the forefront of AI and to make greater contributions to the global AI innovation and application.",
-            "zh": "从许多指标来看，中国已成为人工智能技术开发和市场应用领域的全球领跑者。得益于政府、市场和技术等因素，中国企业抓住了快速发展的机遇，因而在人工智能研发、专利注册和测试前沿人工智能技术以推动产业应用方面取得了重大成就。这一势头正推动中国走到人工智能前沿，并为全球人工智能创新和应用作出更大贡献。"
+            "zh": "从许多指标看，中国已成为AI技术开发和市场应用的全球领跑者。得益于政府、市场和技术因素，中国企业抓住了快速发展机遇，在AI研发、注册专利和测试前沿技术以推动产业应用方面成就显著。这一势头正推动中国走在AI前沿，并为全球AI创新和应用作出更大贡献。"
           }
         ]
       },
@@ -674,7 +708,8 @@ window.COURSE_DATA = {
               }
             ],
             "answer": "B",
-            "answerText": "narrow the gap"
+            "answerText": "narrow the gap",
+            "explanation": "原句 catch up 意为“追赶、赶上”；narrow the gap 意为“缩小差距”，最接近。\ncome up 出现、被提出；cover up 掩盖、遮掩。"
           },
           {
             "n": 2,
@@ -694,7 +729,8 @@ window.COURSE_DATA = {
               }
             ],
             "answer": "A",
-            "answerText": "surpassing"
+            "answerText": "surpassing",
+            "explanation": "原句 eclipsing 意为“超过、使黯然失色”；surpassing 意为“超过、胜过”，最接近。\ndominating 支配、占主导；challenging 向……挑战。"
           },
           {
             "n": 3,
@@ -714,7 +750,8 @@ window.COURSE_DATA = {
               }
             ],
             "answer": "C",
-            "answerText": "true"
+            "answerText": "true",
+            "explanation": "原句 undeniable 意为“不可否认的、确实的”；true 意为“真实的、确实的”，最接近。\nuncertain 不确定的；impossible 不可能的。"
           },
           {
             "n": 4,
@@ -734,7 +771,8 @@ window.COURSE_DATA = {
               }
             ],
             "answer": "C",
-            "answerText": "stimuli"
+            "answerText": "stimuli",
+            "explanation": "原句 incentives 意为“激励、刺激因素”；stimuli 是 stimulus 的复数，意为“刺激（因素）”，最接近。\nactions 行动；measures 措施。"
           },
           {
             "n": 5,
@@ -754,7 +792,8 @@ window.COURSE_DATA = {
               }
             ],
             "answer": "A",
-            "answerText": "changes"
+            "answerText": "changes",
+            "explanation": "原句 transformations 意为“转变、变革”；changes 意为“变化”，最接近。\nformations 形成、构造；publications 出版物。"
           },
           {
             "n": 6,
@@ -774,7 +813,8 @@ window.COURSE_DATA = {
               }
             ],
             "answer": "B",
-            "answerText": "foreseeable"
+            "answerText": "foreseeable",
+            "explanation": "原句 conceivable 意为“可想象的、可想到的”；in the conceivable future 相当于“在可预见的未来”，对应 foreseeable。\ndesirable 可取的、令人向往的；distant 遥远的。"
           }
         ]
       },
@@ -809,61 +849,71 @@ window.COURSE_DATA = {
             "n": 1,
             "answer": "attribute",
             "letter": "D",
-            "paragraph": 0
+            "paragraph": 0,
+            "explanation": "attribute（D）：句意“我们把许多进步归功于科学技术”。attribute A to B 把 A 归功于 B；主语 we，一般现在时谓语用原形 attribute。"
           },
           {
             "n": 2,
             "answer": "propelling",
             "letter": "K",
-            "paragraph": 1
+            "paragraph": 1,
+            "explanation": "propelling（K）：句意“科学技术改变了我们的生活和工作方式，推动我们进入一个几秒钟内就能与全球交流的世界”。propel sb into… 推动某人进入……；现在分词短语作结果状语。"
           },
           {
             "n": 3,
             "answer": "volumes",
             "letter": "O",
-            "paragraph": 1
+            "paragraph": 1,
+            "explanation": "volumes（O）：句意“只需点击一下按钮，我们就能获取海量信息”。vast volumes of information 海量信息；volumes 表“大量”。"
           },
           {
             "n": 4,
             "answer": "utilize",
             "letter": "N",
-            "paragraph": 1
+            "paragraph": 1,
+            "explanation": "utilize（N）：句意“我们可以利用它们完成过去不可能完成的任务”。utilize 利用；can 后接动词原形。"
           },
           {
             "n": 5,
             "answer": "refinement",
             "letter": "L",
-            "paragraph": 2
+            "paragraph": 2,
+            "explanation": "refinement（L）：句意“科学技术最重要的属性之一是现有技术的改进完善和新技术的开发”。the refinement of existing technologies 对现有技术的改良；refine 的名词形式。"
           },
           {
             "n": 6,
             "answer": "compatible",
             "letter": "E",
-            "paragraph": 2
+            "paragraph": 2,
+            "explanation": "compatible（E）：句意“这促成了能够协同工作、运行顺畅的兼容系统和设备”。compatible systems and devices 兼容系统与设备；compatible 意为“兼容的、相容的”。"
           },
           {
             "n": 7,
             "answer": "incentive",
             "letter": "I",
-            "paragraph": 2
+            "paragraph": 2,
+            "explanation": "incentive（I）：句意“为进一步创新提供动力/激励”。a(n) incentive for further innovation；incentive 动机、激励。"
           },
           {
             "n": 8,
             "answer": "transformation",
             "letter": "M",
-            "paragraph": 2
+            "paragraph": 2,
+            "explanation": "transformation（M）：句意“因此，我们正目睹一场旧技术消失、更先进技术出现的转型”。witness a transformation where… 目睹……的转变；where 引导定语从句。"
           },
           {
             "n": 9,
             "answer": "potential",
             "letter": "J",
-            "paragraph": 3
+            "paragraph": 3,
+            "explanation": "potential（J）：句意“科学技术的潜力是无限的，我们才刚刚触及可能性的表面”。the potential of science and technology 科技潜力；limitless 作表语。"
           },
           {
             "n": 10,
             "answer": "advancements",
             "letter": "A",
-            "paragraph": 4
+            "paragraph": 4,
+            "explanation": "advancements（A）：句意“我们必须拥抱这些进步的潜力，同时留意其影响”。these advancements 指代上文的科技进步，用复数；与 potential 搭配。"
           }
         ],
         "answers": {
